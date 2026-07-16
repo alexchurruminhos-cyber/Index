@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToP Mix Celulares - Novos, Seminovos e Assistência</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0f19;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: linear-gradient(145deg, #111827, #1f2937);
+            border: 1px solid #374151;
+            border-radius: 24px;
+            padding: 40px 24px;
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        .logo-area {
+            margin-bottom: 24px;
+        }
+
+        .logo-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            background: linear-gradient(to right, #60a5fa, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tagline {
+            font-size: 14px;
+            color: #9ca3af;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #d1d5db;
+            margin-bottom: 32px;
+        }
+
+        .services {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 32px;
+            text-align: left;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .service-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+            color: #e5e7eb;
+            margin-bottom: 10px;
+        }
+
+        .service-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .service-item span {
+            color: #3b82f6;
+            font-weight: bold;
+        }
+
+        .btn-whatsapp {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: #25d366;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 16px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:active {
+            transform: scale(0.98);
+            box-shadow: 0 2px 5px rgba(37, 211, 102, 0.2);
+        }
+
+        .btn-whatsapp svg {
+            width: 20px;
+            height: 20px;
+            fill: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-area">
+            <span class="logo-icon">📱</span>
+            <h1>ToP Mix</h1>
+            <div class="tagline">Celulares</div>
+        </div>
+
+        <p>Encontre os melhores smartphones novos e seminovos, acessórios de alta qualidade e assistência técnica especializada com quem entende do assunto.</p>
+
+        <div class="services">
+            <div class="service-item"><span>✓</span> Celulares Novos & Seminovos</div>
+            <div class="service-item"><span>✓</span> Assistência Técnica Especializada</div>
+            <div class="service-item"><span>✓</span> Acessórios e Películas Premium</div>
+            <div class="service-item"><span>✓</span> Garantia e Confiança</div>
+        </div>
+
+        <a href="https://wa.me/5515998319374" class="btn-whatsapp" target="_blank">
+            <svg viewBox="0 0 24 24">
+                <path d="M12.004 2c-5.51 0-9.99 4.49-9.99 10 0 1.77.47 3.43 1.29 4.88l-1.3 4.77 4.9-.1.01-.01c1.4-.73 2.98-1.12 4.6-1.12 5.51 0 9.99-4.49 9.99-10s-4.48-10-9.99-10zm.01 17.5c-1.52 0-3.01-.41-4.31-1.19l-.31-.18-3.21.6.61-3.12-.2-.32c-.85-1.35-1.3-2.91-1.3-4.51 0-4.69 3.82-8.5 8.51-8.5 4.69 0 8.5 3.81 8.5 8.5-.01 4.69-3.83 8.5-8.51 8.5zm4.65-6.33c-.25-.13-1.5-.74-1.74-.83-.23-.08-.4-.13-.56.13-.17.25-.66.83-.81.99-.15.17-.3.18-.56.06-.25-.13-1.07-.39-2.03-1.25-.75-.67-1.26-1.5-1.4-1.76-.15-.25-.02-.39.11-.52.12-.11.25-.29.38-.44.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.5-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.17 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.5-.61 1.71-1.2.21-.58.21-1.09.15-1.2-.06-.11-.22-.17-.47-.3z"/>
+            </svg>
+            Falar no WhatsApp
+        </a>
+    </div>
+
+</body>
+</html>
